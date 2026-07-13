@@ -14,17 +14,16 @@ body{
 display: flex;
 flex-direction: row;
 align-items: center;
-justify-content: center;
-min-height: 100vh;
-gap: 50px;
 justify-content: space-between;
 gap: 74px;
-padding: 156px 277px 277px 156px;
+padding: 156px 277px 156px 277px;
 }
 
 .picture{
+    box-sizing: border-box;
     width: 674px;
     height: 594px;
+    padding-right: 71px;
 }
 
 .trans{
@@ -34,13 +33,15 @@ padding: 156px 277px 277px 156px;
     z-index: -1; 
 }
 
+
 .login__container{
-    padding: 49px 60px 24px 60px;
+    box-sizing: border-box;
     background: rgba(255, 255, 255, .3);
     border-radius: 24px;
     display: flex;
     align-items: center;
-    
+    justify-content: center;
+     padding: 49px 60px 24px 60px;
 }
 
 .compani{
@@ -54,3 +55,24 @@ padding: 156px 277px 277px 156px;
     font-size: 48px;
     margin: 0 1px 25px 0 ;
 }
+
+input{
+    max-width: 100%;
+}
+
+ email__desc, password__desc{
+    font-size: 13px;
+ }
+
+
+.password__input, .email__input {
+    width: 100%;
+    height: 100%;
+    height: 60px;
+    background: transparent;
+    border: 2px solid rgb(247, 215, 215, .2);
+    border-radius: 40px;
+    font-size: 20px;
+    padding-left: 15px;
+
+ }
