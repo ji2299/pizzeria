@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Dm Sans", sans-serif;
+    text-decoration: none;
+}
+
+body{
+    background: #FFD1B0;
+}
+
+.main__container{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: center;
+min-height: 100vh;
+gap: 50px;
+justify-content: space-between;
+gap: 74px;
+padding: 156px 277px 277px 156px;
+}
+
+.picture{
+    width: 674px;
+    height: 594px;
+}
+
+.trans{
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: -1; 
+}
+
+.login__container{
+    padding: 49px 60px 24px 60px;
+    background: rgba(255, 255, 255, .3);
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.compani{
+    color: #F25019;
+    font-weight: 300;
+    font-size: 18px;
+}
+
+.title__login{
+    font-weight: 400;
+    font-size: 48px;
+    margin: 0 1px 25px 0 ;
+}
